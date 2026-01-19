@@ -1,0 +1,30 @@
+﻿<Window x:Class="MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:wf="clr-namespace:System.Windows.Forms;assembly=System.Windows.Forms"
+        xmlns:wfi="clr-namespace:System.Windows.Forms.Integration;assembly=WindowsFormsIntegration"
+        xmlns:local="clr-namespace:_3D"
+        mc:Ignorable="d"
+        Title="Solid Edge 3D Viewer (Read-Only)" Height="600" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+
+        <!-- 内嵌的 Solid Edge 预览区域 -->
+        <!-- 注意：WPF 需要 WindowsFormsHost 来承载 ActiveX 控件 -->
+        <Border Grid.Row="0" BorderBrush="#FF888888" BorderThickness="1" Margin="5">
+            <wfi:WindowsFormsHost x:Name="hostArea">
+                <!-- 我们将在代码中动态注入 SEPreview 控件 -->
+            </wfi:WindowsFormsHost>
+        </Border>
+        
+        <Button Grid.Row="1" Content="打开 .Asm/.Par 文件" VerticalAlignment="Center" HorizontalAlignment="Center" Width="200" Height="30" Click="BtnOpen_Click"/>
+        
+        <!-- 状态栏: 用于实时显示调试信息 -->
+        <TextBlock x:Name="statusTxt" Grid.Row="1" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="10,0,0,0" Foreground="Red" Text="就绪"/>
+    </Grid>
+</Window>

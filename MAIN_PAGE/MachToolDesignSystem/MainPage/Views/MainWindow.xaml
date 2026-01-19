@@ -1,0 +1,666 @@
+﻿<Window
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:MainPage.Views"
+    xmlns:av="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="av" x:Class="MainPage.Views.MainWindow"
+    Title="{Binding Model.WindowTitle}"
+    Icon="/Res/icons/model.png"
+    Width="{Binding Model.WindowWidth}"
+    Height="{Binding Model.WindowHeight}"
+    WindowStartupLocation="CenterScreen" 
+    WindowStyle="None"
+    AllowsTransparency="False"
+    ResizeMode="CanResizeWithGrip"
+    av:DesignHeight="720" av:DesignWidth="1080">
+
+    <Window.InputBindings>
+        <!-- 保存快捷键: Ctrl + S -->
+        <KeyBinding Key="S" Modifiers="Control" Command="{x:Static local:MainWindow.SaveCommandBinding}"/>
+        <!-- 另存为快捷键: Ctrl + Shift + S -->
+        <KeyBinding Key="S" Modifiers="Control+Shift" Command="{x:Static local:MainWindow.SaveAsCommandBinding}"/>
+        <!-- 撤销快捷键: Ctrl + Z -->
+        <KeyBinding Key="Z" Modifiers="Control" Command="{x:Static local:MainWindow.UndoCommandBinding}"/>
+        <!-- 重做快捷键: Ctrl + Shift + Z -->
+        <KeyBinding Key="Z" Modifiers="Control+Shift" Command="{x:Static local:MainWindow.RedoCommandBinding}"/>
+    </Window.InputBindings>
+
+    <Window.Resources>
+        <!-- 新建项目下拉菜单 -->
+        <ContextMenu x:Key="NewProjectMenu" MaxWidth="190">
+            <MenuItem Header="新建机床正向设计项目" Command="{Binding NewCommand}" Padding="8,7">
+                <MenuItem.Icon>
+                    <Image Source="/Res/New/NewMTFD.png" Width="16" Height="16"/>
+                </MenuItem.Icon>
+            </MenuItem>
+            <MenuItem Header="新建AI推理项目" Command="{Binding NewPartCommand}" Padding="8,7">
+                <MenuItem.Icon>
+                    <TextBlock Text="AI" FontSize="10" FontWeight="Bold" Foreground="#555555"/>
+                </MenuItem.Icon>
+            </MenuItem>
+            <MenuItem Header="新建结构建模项目" Command="{Binding NewSheetMetalCommand}" Padding="8,7">
+                <MenuItem.Icon>
+                    <Image Source="/Res/icons/model1.png" Width="16" Height="16"/>
+                </MenuItem.Icon>
+            </MenuItem>
+            <MenuItem Header="新建静动热仿真项目" Command="{Binding NewAssemblyCommand}" Padding="8,7">
+                <MenuItem.Icon>
+                    <Image Source="/Res/icons/simulation.png" Width="16" Height="16"/>
+                </MenuItem.Icon>
+            </MenuItem>
+            <MenuItem Header="新建多体动力学仿真项目" Command="{Binding NewMultibodyDynamicsCommand}" Padding="8,7">
+                <MenuItem.Icon>
+                    <Image Source="/Res/icons/动力.png" Width="16" Height="16"/>
+                </MenuItem.Icon>
+            </MenuItem>
+            <MenuItem Header="新建精度分配项目" Command="{Binding NewAccuracyAllocationCommand}" Padding="8,7">
+                <MenuItem.Icon>
+                    <Image Source="/Res/icons/Assignment.png" Width="16" Height="16"/>
+                </MenuItem.Icon>
+            </MenuItem>
+        </ContextMenu>
+    </Window.Resources>
+
+    <DockPanel LastChildFill="True">
+        <!-- 自定义标题栏 -->
+        <Grid x:Name="TitleBar" DockPanel.Dock="Top" Background="White" Height="26" MouseLeftButtonDown="TitleBar_MouseLeftButtonDown">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Logo（左侧，可点击返回首页） -->
+            <Image x:Name="LogoImage" Grid.Column="0" Source="/Res/icons/model.png" Width="30" 
+                   HorizontalAlignment="Left" Margin="2,1,0,1" Cursor="Hand" 
+                   MouseLeftButtonDown="LogoImage_MouseLeftButtonDown"/>
+
+            <!-- 快捷操作按钮（logo右侧） -->
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="-3,0,10,0">
+                <Button x:Name="TitleBarNewButton" Width="28" Height="24" Background="Transparent" Click="NewCommand_Click" 
+                        ToolTip="新建" Style="{StaticResource TitleBarButtonStyle}" Padding="0"
+                        ContextMenu="{StaticResource NewProjectMenu}">
+                    <Image Source="/Res/title/new.png" Width="16" Height="16"/>
+                </Button>
+                <Button Width="28" Height="24" Background="Transparent" Click="OpenCommand_Click" 
+                        ToolTip="打开" Style="{StaticResource TitleBarButtonStyle}" Padding="0">
+                    <Image Source="/Res/title/open.png" Width="16" Height="16"/>
+                </Button>
+                <Button Width="28" Height="24" Background="Transparent" Click="SaveCommand_Click" 
+                        ToolTip="保存" Style="{StaticResource TitleBarButtonStyle}" Padding="0">
+                    <Image Source="/Res/title/save.png" Width="16" Height="16"/>
+                </Button>
+                <Button Width="28" Height="24" Background="Transparent" Click="SaveAsCommand_Click" 
+                        ToolTip="另存为" Style="{StaticResource TitleBarButtonStyle}" Padding="0">
+                    <Image Source="/Res/title/saveas.png" Width="16" Height="16"
+                               VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                </Button>
+                <Separator Width="1" Background="#E0E0E0" Margin="-4,0,3,0"/>
+                <Button Width="28" Height="24" Background="Transparent" Click="UndoCommand_Click" 
+                        ToolTip="撤销" Style="{StaticResource TitleBarButtonStyle}" Padding="0">
+                    <Image Source="/Res/title/undo.png" Width="16" Height="16"/>
+                </Button>
+                <Button Width="28" Height="24" Background="Transparent" Click="RedoCommand_Click" 
+                        ToolTip="重做" Style="{StaticResource TitleBarButtonStyle}" Padding="0">
+                    <Image Source="/Res/title/redo.png" Width="16" Height="16"/>
+                </Button>
+                <Button Width="28" Height="24" Background="Transparent" Click="UndoAllCommand_Click" 
+                        ToolTip="撤销所有" Style="{StaticResource TitleBarButtonStyle}" Padding="0">
+                    <Image Source="/Res/title/undoall.png" Width="16" Height="16"/>
+                </Button>
+            </StackPanel>
+
+            <!-- 标题（居中） -->
+            <TextBlock Grid.Column="2" Text="{Binding Model.WindowTitle}" 
+                       FontSize="12.5" FontWeight="Bold" Foreground="Black" FontFamily="Microsoft YaHei UI"
+                       VerticalAlignment="Center" HorizontalAlignment="Center"/>
+
+            <!-- 窗口控制按钮（右侧） -->
+            <StackPanel Grid.Column="3" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,0,0">
+                <Button Width="40" Height="26" Background="Transparent" Click="MinimizeButton_Click" 
+                        ToolTip="最小化" BorderThickness="0" VerticalContentAlignment="Center" HorizontalContentAlignment="Center">
+                    <Button.Style>
+                        <Style BasedOn="{StaticResource TitleBarButtonStyle}" TargetType="Button">
+                            <Style.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter Property="Background" Value="#E0E0E0"/>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Button.Style>
+                    <TextBlock Text="─" Foreground="#505050" FontSize="12" FontWeight="Bold"/>
+                </Button>
+                <Button x:Name="MaxRestoreButton" Width="40" Height="26" Background="Transparent" Click="MaximizeButton_Click" 
+                        ToolTip="最大化" BorderThickness="0" VerticalContentAlignment="Center" HorizontalContentAlignment="Center">
+                    <Button.Style>
+                        <Style BasedOn="{StaticResource TitleBarButtonStyle}" TargetType="Button">
+                            <Style.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter Property="Background" Value="#E0E0E0"/>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Button.Style>
+                    <TextBlock x:Name="MaxRestoreButtonIcon" Text="□" Foreground="#505050" FontSize="12" FontWeight="Bold"/>
+                </Button>
+                <Button Width="40" Height="26" Background="Transparent" Click="CloseButton_Click" 
+                        ToolTip="关闭" BorderThickness="0" VerticalContentAlignment="Center" HorizontalContentAlignment="Center">
+                    <Button.Style>
+                        <Style BasedOn="{StaticResource TitleBarCloseButtonStyle}" TargetType="Button">
+                            <Style.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter Property="Background" Value="#E81123"/>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Button.Style>
+                    <TextBlock Text="✕" Foreground="#505050" FontSize="14" FontWeight="Bold"/>
+                </Button>
+            </StackPanel>
+        </Grid>
+
+        <!-- 顶部 Ribbon 工具栏区域 -->
+        <Grid DockPanel.Dock="Top" Background="#F5F5F5">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            
+            <!-- 标签页行 -->
+            <StackPanel Grid.Row="0" Orientation="Horizontal" Background="#F5F5F5">
+                <!-- Ribbon 标签按钮 -->
+                <RadioButton x:Name="TabFile" Content="文件" Style="{StaticResource RibbonTabStyle}" GroupName="RibbonTabs"/>
+                <RadioButton x:Name="TabHome" Content="主页" Style="{StaticResource RibbonTabStyle}" IsChecked="True" GroupName="RibbonTabs"/>
+                <RadioButton x:Name="TabTools" Content="工具" Style="{StaticResource RibbonTabStyle}" GroupName="RibbonTabs"/>
+                <RadioButton x:Name="TabData" Content="数据" Style="{StaticResource RibbonTabStyle}" GroupName="RibbonTabs"/>
+                <RadioButton x:Name="TabView" Content="视图" Style="{StaticResource RibbonTabStyle}" GroupName="RibbonTabs"/>
+                <RadioButton x:Name="TabHelp" Content="帮助" Style="{StaticResource RibbonTabStyle}" GroupName="RibbonTabs"/>
+            </StackPanel>
+            
+            <!-- 功能区内容面板 -->
+            <Border Grid.Row="1" Background="#F0F0F0" BorderBrush="#D0D0D0" BorderThickness="0,1,0,1" Padding="5,3" MinHeight="70">
+                <Grid>
+                    <!-- 文件 功能区 -->
+                    <StackPanel Orientation="Horizontal" Visibility="{Binding IsChecked, ElementName=TabFile, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <Border BorderBrush="#C0C0C0" BorderThickness="0,0,1,0" Padding="5,0,15,0">
+                            <StackPanel Orientation="Horizontal">
+                                <Button x:Name="RibbonNewButton" Style="{StaticResource RibbonButtonStyle}" ToolTip="新建" 
+                                        Click="NewCommand_Click"
+                                        ContextMenu="{StaticResource NewProjectMenu}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/newfile.png" Width="30" Height="30"/>
+                                        <TextBlock Text="新建" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="打开" 
+                                        Click="OpenCommand_Click">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/OpenFile.png" Width="30" Height="30"/>
+                                        <TextBlock Text="打开" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </Border>
+                        <Border BorderBrush="#C0C0C0" BorderThickness="0,0,1,0" Padding="10,0,15,0">
+                            <StackPanel Orientation="Horizontal">
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="导入" 
+                                        Command="{Binding ImportCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/import.png" Width="30" Height="30"/>
+                                        <TextBlock Text="导入" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="导出" 
+                                        Command="{Binding ExportCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/export.png" Width="30" Height="30"/>
+                                        <TextBlock Text="导出" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </Border>
+                        <Border Padding="10,0,15,0">
+                            <StackPanel Orientation="Horizontal">
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="退出" 
+                                        Click="ExitButton_Click">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/exit.png" Width="28" Height="28" Cursor=""/>
+                                        <TextBlock Text="退出" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                    
+                    <!-- 主页 功能区 -->
+                    <StackPanel Orientation="Horizontal" Visibility="{Binding IsChecked, ElementName=TabHome, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <Border BorderBrush="#C0C0C0" BorderThickness="0,0,1,0" Padding="5,0,15,0">
+                            <StackPanel Orientation="Horizontal">
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="主屏幕">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/app.png" Width="32" Height="32"/>
+                                        <TextBlock Text="主屏幕" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="预定义">
+                                    <StackPanel>
+                                        <!-- <Image Source="/Res/icons/modeling.png" Width="32" Height="32"/> -->
+                                        <TextBlock Text="预定义" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                    
+                    <!-- 工具 功能区 -->
+                    <StackPanel Orientation="Horizontal" Visibility="{Binding IsChecked, ElementName=TabTools, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <Border BorderBrush="#C0C0C0" BorderThickness="0,0,1,0" Padding="5,0,15,0">
+                            <StackPanel Orientation="Horizontal">
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="结构建模" 
+                                        Command="{Binding StructuralModelingCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/model1.png" Width="32" Height="32"/>
+                                        <TextBlock Text="结构建模" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="静动热仿真" 
+                                        Command="{Binding ThermalSimulationCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/simulation.png" Width="32" Height="32"/>
+                                        <TextBlock Text="静动热仿真" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="多体动力学仿真"
+                                        Command="{Binding MultibodySimulationCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/动力.png" Width="32" Height="32"/>
+                                        <TextBlock Text="多体仿真" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="精度分配"
+                                        Command="{Binding AccuracyAllocationCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/Assignment.png" Width="32" Height="32"/>
+                                        <TextBlock Text="精度分配" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="虚拟装调">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/virtual.png" Width="32" Height="32"/>
+                                        <TextBlock Text="虚拟装调" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                    
+                    <!-- 数据 功能区 -->
+                    <StackPanel Orientation="Horizontal" Visibility="{Binding IsChecked, ElementName=TabData, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <Border BorderBrush="#C0C0C0" BorderThickness="0,0,1,0" Padding="5,0,15,0">
+                            <StackPanel Orientation="Horizontal">
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="连接数据库" 
+                                        Command="{Binding ConnectDatabaseCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/database.png" Width="32" Height="32"/>
+                                        <TextBlock Text="数据库" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="连接知识库" 
+                                        Command="{Binding ConnectKnowledgebaseCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/knowledge.png" Width="32" Height="32"/>
+                                        <TextBlock Text="知识库" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="打开模型库" 
+                                        Command="{Binding ConnectModelbaseCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/gear.png" Width="32" Height="32"/>
+                                        <TextBlock Text="模型库" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                    
+                    <!-- 视图 功能区 -->
+                    <StackPanel Orientation="Horizontal" Visibility="{Binding IsChecked, ElementName=TabView, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <Border BorderBrush="#C0C0C0" BorderThickness="0,0,1,0" Padding="5,0,15,0">
+                            <StackPanel Orientation="Horizontal">
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="刷新" 
+                                        Command="{Binding RefreshCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/app.png" Width="32" Height="32"/>
+                                        <TextBlock Text="刷新" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="全屏" 
+                                        Command="{Binding FullscreenCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/app.png" Width="32" Height="32"/>
+                                        <TextBlock Text="全屏" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                    
+                    <!-- 帮助 功能区 -->
+                    <StackPanel Orientation="Horizontal" Visibility="{Binding IsChecked, ElementName=TabHelp, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <Border BorderBrush="#C0C0C0" BorderThickness="0,0,1,0" Padding="5,0,15,0">
+                            <StackPanel Orientation="Horizontal">
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="使用手册" 
+                                        Command="{Binding ManualCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/help.png" Width="32" Height="32"/>
+                                        <TextBlock Text="使用手册" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource RibbonButtonStyle}" ToolTip="关于" 
+                                        Command="{Binding AboutCommand}">
+                                    <StackPanel>
+                                        <Image Source="/Res/icons/about.png" Width="32" Height="32"/>
+                                        <TextBlock Text="关于" FontSize="11" HorizontalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </Grid>
+
+        <StatusBar DockPanel.Dock="Bottom" Background="#F5F5F5" Foreground="#666">
+            <Separator />
+            <StatusBarItem HorizontalAlignment="Right">
+                <TextBlock Text="{Binding Model.DatabaseStatus}" />
+            </StatusBarItem>
+        </StatusBar>
+
+        <TabControl x:Name="MainTabControl" Background="White">
+            <!-- 首页TabItem -->
+            <TabItem x:Name="HomeTabItem">
+                <TabItem.Header>
+                    <TextBlock Text="" Width="0" Height="0"/>
+                </TabItem.Header>
+                
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <!-- 左侧边栏 -->
+                        <ColumnDefinition Width="220"/>
+                        <!-- 分隔线 -->
+                        <ColumnDefinition Width="1"/>
+                        <!-- 右侧主内容区 -->
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- 左侧边栏 -->
+                    <Grid Grid.Column="0" Background="#F8F8F8">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel Margin="0">
+                                
+                                <!-- 打开区域 -->
+                                <TextBlock Text="打开" FontSize="16" FontWeight="Bold" 
+                                           Foreground="#1565C0" Margin="15,20,15,10"/>
+                                
+                                <Button Style="{StaticResource SidebarButtonActiveStyle}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="🕐" FontSize="16" Margin="0,0,10,0"/>
+                                        <TextBlock Text="最近的" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                
+                                <Button Style="{StaticResource SidebarButtonStyle}"
+                                        Click="OpenCommand_Click">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="📁" FontSize="16" Margin="0,0,10,0"/>
+                                        <TextBlock Text="浏览" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+
+                                <!-- 分隔线 -->
+                                <Separator Margin="15,15,15,5" Background="#E0E0E0"/>
+
+                                <!-- 新建区域 -->
+                                <TextBlock Text="新建" FontSize="16" FontWeight="Bold" 
+                                           Foreground="#C62828" Margin="15,10,15,10"/>
+                                
+                                <Button Style="{StaticResource SidebarButtonStyle}"
+                                        Command="{Binding NewCommand}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Image Source="/Res/New/NewMTFD.png" Width="20" Height="20" Margin="0,0,10,0"/>
+                                        <TextBlock Text="新建机床正向设计项目" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                
+                                <Button Style="{StaticResource SidebarButtonStyle}"
+                                        Command="{Binding NewPartCommand}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="AI" FontSize="14" FontWeight="Bold" Foreground="#555555" Width="20" Margin="0,0,10,0" VerticalAlignment="Center"/>
+                                        <TextBlock Text="新建AI推理项目" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                                
+                                <Button Style="{StaticResource SidebarButtonStyle}"
+                                        Command="{Binding NewSheetMetalCommand}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Image Source="/Res/icons/model1.png" Width="20" Height="20" Margin="0,0,10,0"/>
+                                        <TextBlock Text="新建结构建模项目" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+
+                                <Button Style="{StaticResource SidebarButtonStyle}"
+                                        Command="{Binding NewAssemblyCommand}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Image Source="/Res/icons/simulation.png" Width="20" Height="20" Margin="0,0,10,0"/>
+                                        <TextBlock Text="新建静动热仿真项目" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+
+                                <Button Style="{StaticResource SidebarButtonStyle}"
+                                        Command="{Binding NewMultibodyDynamicsCommand}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Image Source="/Res/icons/动力.png" Width="20" Height="20" Margin="0,0,10,0"/>
+                                        <TextBlock Text="新建多体动力学仿真项目" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+
+                                <Button Style="{StaticResource SidebarButtonStyle}"
+                                        Command="{Binding NewAccuracyAllocationCommand}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Image Source="/Res/icons/Assignment.png" Width="20" Height="20" Margin="0,0,10,0"/>
+                                        <TextBlock Text="新建精度分配项目" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </ScrollViewer>
+                    </Grid>
+
+                    <!-- 分隔线 -->
+                    <Border Grid.Column="1" Background="#E0E0E0"/>
+
+                    <!-- 右侧主内容区 -->
+                    <Grid Grid.Column="2">
+                        <Grid.RowDefinitions>
+                            <!-- 标签切换区 -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 内容区 -->
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        
+                        <!-- 背景图片（从左到右渐变透明） -->
+                        <Image Grid.RowSpan="2" Source="/Res/images/BG.png" Stretch="UniformToFill" 
+                               HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                            <Image.OpacityMask>
+                                <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
+                                    <GradientStop Color="Transparent" Offset="0"/>
+                                    <GradientStop Color="#40000000" Offset="0.3"/>
+                                    <GradientStop Color="#80000000" Offset="0.6"/>
+                                    <GradientStop Color="#FF000000" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Image.OpacityMask>
+                        </Image>
+
+                        <!-- 文件/文件夹切换标签 -->
+                        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="20,15,20,10">
+                            <RadioButton x:Name="FileTabButton" Content="文件" GroupName="RecentViewTabs" 
+                                         IsChecked="True" Style="{StaticResource {x:Type RadioButton}}"
+                                         FontSize="18" FontWeight="Bold" Foreground="#1565C0" 
+                                         Margin="0,0,30,0" Cursor="Hand" BorderThickness="0" Background="Transparent">
+                                <RadioButton.Template>
+                                    <ControlTemplate TargetType="RadioButton">
+                                        <Grid>
+                                            <TextBlock Text="{TemplateBinding Content}" 
+                                                       FontSize="{TemplateBinding FontSize}"
+                                                       FontWeight="{TemplateBinding FontWeight}"
+                                                       Foreground="{TemplateBinding Foreground}"
+                                                       Cursor="Hand"/>
+                                            <Border Height="3" Background="#1565C0" VerticalAlignment="Bottom"
+                                                    Visibility="{TemplateBinding IsChecked, Converter={StaticResource BoolToVisibilityConverter}}"/>
+                                        </Grid>
+                                    </ControlTemplate>
+                                </RadioButton.Template>
+                            </RadioButton>
+                            <RadioButton x:Name="FolderTabButton" Content="文件夹" GroupName="RecentViewTabs"
+                                         Style="{StaticResource {x:Type RadioButton}}"
+                                         FontSize="18" FontWeight="Bold" Foreground="#1565C0" 
+                                         Cursor="Hand" BorderThickness="0" Background="Transparent">
+                                <RadioButton.Template>
+                                    <ControlTemplate TargetType="RadioButton">
+                                        <Grid>
+                                            <TextBlock Text="{TemplateBinding Content}" 
+                                                       FontSize="{TemplateBinding FontSize}"
+                                                       FontWeight="{TemplateBinding FontWeight}"
+                                                       Foreground="{TemplateBinding Foreground}"
+                                                       Cursor="Hand"/>
+                                            <Border Height="3" Background="#1565C0" VerticalAlignment="Bottom"
+                                                    Visibility="{TemplateBinding IsChecked, Converter={StaticResource BoolToVisibilityConverter}}"/>
+                                        </Grid>
+                                    </ControlTemplate>
+                                </RadioButton.Template>
+                            </RadioButton>
+                        </StackPanel>
+
+                        <!-- 文件列表视图 -->
+                        <ListBox Grid.Row="1" x:Name="RecentProjectsList"
+                                 ItemsSource="{Binding RecentProjects}"
+                                 Visibility="{Binding IsChecked, ElementName=FileTabButton, Converter={StaticResource BoolToVisibilityConverter}}"
+                                 Background="Transparent"
+                                 BorderThickness="0"
+                                 Margin="10,0,10,10"
+                                 MouseDoubleClick="RecentProjectsList_MouseDoubleClick">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <Grid Margin="10,8" Cursor="Hand">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="50"/>
+                                            <ColumnDefinition Width="*"/>
+                                        </Grid.ColumnDefinitions>
+                                        
+                                        <!-- 文件图标 -->
+                                        <Border Grid.Column="0" Width="40" Height="40" 
+                                                Background="#F0F0F0" CornerRadius="4"
+                                                HorizontalAlignment="Center">
+                                            <Grid>
+                                                <!-- 图片图标 -->
+                                                <Image Source="{Binding Icon}" Width="24" Height="24" 
+                                                       HorizontalAlignment="Center" 
+                                                       VerticalAlignment="Center"
+                                                       Visibility="{Binding Icon, Converter={StaticResource NullToVisibilityConverter}}"/>
+                                                <!-- AI文字图标 -->
+                                                <TextBlock Text="AI" FontSize="14" FontWeight="Bold" 
+                                                           Foreground="#555555"
+                                                           HorizontalAlignment="Center" 
+                                                           VerticalAlignment="Center"
+                                                           Visibility="{Binding Icon, Converter={StaticResource NullToVisibilityInvertedConverter}}"/>
+                                            </Grid>
+                                        </Border>
+                                        
+                                        <!-- 文件信息 -->
+                                        <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="10,0,0,0">
+                                            <TextBlock Text="{Binding FileName}" 
+                                                       FontSize="13" FontWeight="Medium"
+                                                       Foreground="#333"/>
+                                            <TextBlock Text="{Binding FilePath}" 
+                                                       FontSize="11" Foreground="#888"
+                                                       TextTrimming="CharacterEllipsis"/>
+                                        </StackPanel>
+                                    </Grid>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                            <ListBox.ItemContainerStyle>
+                                <Style TargetType="ListBoxItem">
+                                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                                    <Setter Property="Padding" Value="0"/>
+                                    <Setter Property="Margin" Value="0"/>
+                                    <Style.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#E3F2FD"/>
+                                        </Trigger>
+                                        <Trigger Property="IsSelected" Value="True">
+                                            <Setter Property="Background" Value="#BBDEFB"/>
+                                        </Trigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </ListBox.ItemContainerStyle>
+                        </ListBox>
+
+                        <!-- 文件夹列表视图 -->
+                        <ListBox Grid.Row="1" x:Name="RecentFoldersList"
+                                 ItemsSource="{Binding RecentFolders}"
+                                 Visibility="{Binding IsChecked, ElementName=FolderTabButton, Converter={StaticResource BoolToVisibilityConverter}}"
+                                 Background="Transparent"
+                                 BorderThickness="0"
+                                 Margin="10,0,10,10"
+                                 MouseDoubleClick="RecentFoldersList_MouseDoubleClick">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <Grid Margin="10,8" Cursor="Hand">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="50"/>
+                                            <ColumnDefinition Width="*"/>
+                                        </Grid.ColumnDefinitions>
+                                        
+                                        <!-- 文件夹图标 -->
+                                        <Border Grid.Column="0" Width="40" Height="40" 
+                                                Background="#FFF9C4" CornerRadius="4"
+                                                HorizontalAlignment="Center">
+                                            <TextBlock Text="{Binding Icon}" FontSize="20" 
+                                                       HorizontalAlignment="Center" 
+                                                       VerticalAlignment="Center"/>
+                                        </Border>
+                                        
+                                        <!-- 文件夹信息 -->
+                                        <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="10,0,0,0">
+                                            <TextBlock Text="{Binding DisplayText}" 
+                                                       FontSize="13" FontWeight="Medium"
+                                                       Foreground="#333"/>
+                                            <TextBlock Text="{Binding FolderPath}" 
+                                                       FontSize="11" Foreground="#888"
+                                                       TextTrimming="CharacterEllipsis"/>
+                                        </StackPanel>
+                                    </Grid>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                            <ListBox.ItemContainerStyle>
+                                <Style TargetType="ListBoxItem">
+                                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                                    <Setter Property="Padding" Value="0"/>
+                                    <Setter Property="Margin" Value="0"/>
+                                    <Style.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#E3F2FD"/>
+                                        </Trigger>
+                                        <Trigger Property="IsSelected" Value="True">
+                                            <Setter Property="Background" Value="#BBDEFB"/>
+                                        </Trigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </ListBox.ItemContainerStyle>
+                        </ListBox>
+                    </Grid>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </DockPanel>
+</Window>

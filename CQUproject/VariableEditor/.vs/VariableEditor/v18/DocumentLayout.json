@@ -1,0 +1,1870 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Desktop\\CQUproject\\VariableEditor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|e:\\desktop\\cquproject\\variableeditor\\variableeditor\\services\\iregistermessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\iregistermessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\iformulaanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\iformulaanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\formulaanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\formulaanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\viewmodels\\windowviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\viewmodels\\windowviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\viewmodels\\replaceoccurrenceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\viewmodels\\replaceoccurrenceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\viewmodels\\rangeruleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\viewmodels\\rangeruleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\viewmodels\\functionwizardsecondstepviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\viewmodels\\functionwizardsecondstepviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\viewmodels\\createspecificationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\viewmodels\\createspecificationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\views\\createspecificationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\views\\createspecificationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\sqlsetting.ini||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\sqlsetting.ini||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\mathfunctions.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\mathfunctions.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\tools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\tools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\models\\rangelimittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\models\\rangelimittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\models\\functionbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\models\\functionbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\views\\functionwizardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\views\\functionwizardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\views\\functionwizardsecondstepwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\views\\functionwizardsecondstepwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\writetovariableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\writetovariableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\viewmodels\\progressviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\viewmodels\\progressviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\viewmodels\\functionwizardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\viewmodels\\functionwizardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\createnewspecificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\createnewspecificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\createdimensionhighlightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\createdimensionhighlightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\closewindowmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\closewindowmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\alloccurrenceloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\alloccurrenceloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\rangelimitanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\rangelimitanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\replaceoccurrenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\replaceoccurrenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\specificationruleanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\specificationruleanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\registermessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\registermessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\propertyhandlerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\propertyhandlerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\loadvariablelistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\loadvariablelistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\iwritetovariableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\iwritetovariableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\ispecificationruleanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\ispecificationruleanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\ireplaceoccurrenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\ireplaceoccurrenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\irangelimitanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\irangelimitanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\ipropertyhandlerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\ipropertyhandlerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\iloadvariablelistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\iloadvariablelistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\igetfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\igetfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\icreatenewspecificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\icreatenewspecificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\icreatedimensionhighlightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\icreatedimensionhighlightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\ialloccurrencesloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\ialloccurrencesloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\services\\functionanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\services\\functionanalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\savesetting.ini||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\savesetting.ini||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\sqlhelper\\services\\dbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|solutionrelative:sqlhelper\\services\\dbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\sqlhelper\\services\\idatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|solutionrelative:sqlhelper\\services\\idatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\sqlhelper\\services\\isqlsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|solutionrelative:sqlhelper\\services\\isqlsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\sqlhelper\\services\\mysqldatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|solutionrelative:sqlhelper\\services\\mysqldatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\sqlhelper\\services\\sqlsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|solutionrelative:sqlhelper\\services\\sqlsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\sqlhelper\\viewmodels\\sqlsettingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|solutionrelative:sqlhelper\\viewmodels\\sqlsettingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\sqlhelper\\views\\sqlsettingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|solutionrelative:sqlhelper\\views\\sqlsettingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\visibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\visibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\typetovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\typetovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\extensiontoimagepathconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\extensiontoimagepathconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\imagevisibilityvonverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\imagevisibilityvonverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\booltobordercolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\booltobordercolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\models\\variablemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\models\\variablemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\models\\variabletypemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\models\\variabletypemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\models\\parameter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\models\\parameter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\models\\occurrencemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\models\\occurrencemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\models\\intervaltype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\models\\intervaltype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\typetoreadonlyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\typetoreadonlyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\treeviewvisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\treeviewvisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\leveltomarginconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\leveltomarginconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\leveltolinemarginconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\leveltolinemarginconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\leveltocountconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\leveltocountconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\converters\\levelconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\converters\\levelconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\controlhelper\\treeviewhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\controlhelper\\treeviewhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\sqlhelper\\models\\occurrencesqlmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A730AD2-8847-4A4A-BEF2-3439836AB361}|SqlHelper\\SqlHelper.csproj|solutionrelative:sqlhelper\\models\\occurrencesqlmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\views\\loadingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\views\\loadingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\viewmodels\\parameterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\viewmodels\\parameterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\services\\showvariableeditresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\services\\showvariableeditresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\services\\ishowvariableeditresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\services\\ishowvariableeditresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\services\\iconfigsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\services\\iconfigsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\services\\configsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\services\\configsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\models\\variablemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\models\\variablemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\models\\requestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\models\\requestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\models\\parameterinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\models\\parameterinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\models\\occurrencemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\models\\occurrencemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\models\\databaseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\models\\databaseinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\services\\savechangepartsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\services\\savechangepartsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\services\\isavechangepartsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\services\\isavechangepartsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\services\\icreateassemblyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\services\\icreateassemblyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\services\\iconfigsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\services\\iconfigsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\services\\createassemblyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\services\\createassemblyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\services\\configsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\services\\configsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\models\\variablemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\models\\variablemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\models\\suppressmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\models\\suppressmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\models\\requestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\models\\requestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\models\\occurrencemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\models\\occurrencemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\models\\occurrenceeditinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\models\\occurrenceeditinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\controllers\\parametricgeneratorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\controllers\\parametricgeneratorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\configsetting\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|solutionrelative:configsetting\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\configsetting\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|solutionrelative:configsetting\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\configsetting\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|solutionrelative:configsetting\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\configsetting\\services\\iconfigsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|solutionrelative:configsetting\\services\\iconfigsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\configsetting\\services\\configsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|solutionrelative:configsetting\\services\\configsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\configsetting\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|solutionrelative:configsetting\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\configsetting\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9896709D-4885-47E1-AD43-82E571D7A3AE}|ConfigSetting\\ConfigSetting.csproj|solutionrelative:configsetting\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\views\\parameterwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\views\\parameterwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|e:\\desktop\\cquproject\\variableeditor\\parametricgenerationserver\\parametricgenerationserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C1652394-2C76-4689-90CF-0BC52F809568}|ParametricGenerationServer\\ParametricGenerationServer.csproj|solutionrelative:parametricgenerationserver\\parametricgenerationserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\views\\parameterwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\views\\parameterwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\parametricgenerator\\views\\loadingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43B1181-8C28-41AB-A9F2-A1CD1CD0C821}|ParametricGenerator\\ParametricGenerator.csproj|solutionrelative:parametricgenerator\\views\\loadingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\views\\functionwizardwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\views\\functionwizardwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|E:\\Desktop\\CQUproject\\VariableEditor\\variableeditor\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85E2D2A8-F3D7-4471-91D0-AB9C4EB78F3C}|VariableEditor\\VariableEditor.csproj|solutionrelative:variableeditor\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "VariableEditor\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAKwDAAAAAAAAAAAAAJMDAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:43:00.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RangeRuleViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\RangeRuleViewModel.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\ViewModels\\RangeRuleViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\RangeRuleViewModel.cs",
+              "RelativeToolTip": "VariableEditor\\ViewModels\\RangeRuleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:45:34.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReplaceOccurrenceViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\ReplaceOccurrenceViewModel.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\ViewModels\\ReplaceOccurrenceViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\ReplaceOccurrenceViewModel.cs",
+              "RelativeToolTip": "VariableEditor\\ViewModels\\ReplaceOccurrenceViewModel.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:45:41.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WindowViewModelBase.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\WindowViewModelBase.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\ViewModels\\WindowViewModelBase.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\WindowViewModelBase.cs",
+              "RelativeToolTip": "VariableEditor\\ViewModels\\WindowViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:10:07.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormulaAnalysisService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\FormulaAnalysisService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\FormulaAnalysisService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\FormulaAnalysisService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\FormulaAnalysisService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:41.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IFormulaAnalysisService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IFormulaAnalysisService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\IFormulaAnalysisService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IFormulaAnalysisService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\IFormulaAnalysisService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:07.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IRegisterMessageService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IRegisterMessageService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\IRegisterMessageService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IRegisterMessageService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\IRegisterMessageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:14.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FunctionWizardSecondStepViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\FunctionWizardSecondStepViewModel.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\ViewModels\\FunctionWizardSecondStepViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\FunctionWizardSecondStepViewModel.cs",
+              "RelativeToolTip": "VariableEditor\\ViewModels\\FunctionWizardSecondStepViewModel.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:18:03.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateSpecificationViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\CreateSpecificationViewModel.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\ViewModels\\CreateSpecificationViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\CreateSpecificationViewModel.cs",
+              "RelativeToolTip": "VariableEditor\\ViewModels\\CreateSpecificationViewModel.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:17:57.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateSpecificationWindow.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Views\\CreateSpecificationWindow.xaml",
+              "RelativeDocumentMoniker": "VariableEditor\\Views\\CreateSpecificationWindow.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Views\\CreateSpecificationWindow.xaml",
+              "RelativeToolTip": "VariableEditor\\Views\\CreateSpecificationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T08:42:38.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\App.xaml.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\App.xaml.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\App.xaml.cs",
+              "RelativeToolTip": "VariableEditor\\App.xaml.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:17:47.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\App.xaml",
+              "RelativeDocumentMoniker": "VariableEditor\\App.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\App.xaml",
+              "RelativeToolTip": "VariableEditor\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-15T02:48:36.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MathFunctions.xml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\MathFunctions.xml",
+              "RelativeDocumentMoniker": "VariableEditor\\MathFunctions.xml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\MathFunctions.xml",
+              "RelativeToolTip": "VariableEditor\\MathFunctions.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-15T02:48:33.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Tools.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Tools.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Tools.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Tools.cs",
+              "RelativeToolTip": "VariableEditor\\Tools.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T02:48:30.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FunctionBase.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\FunctionBase.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Models\\FunctionBase.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\FunctionBase.cs",
+              "RelativeToolTip": "VariableEditor\\Models\\FunctionBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:14.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RangeLimitType.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\RangeLimitType.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Models\\RangeLimitType.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\RangeLimitType.cs",
+              "RelativeToolTip": "VariableEditor\\Models\\RangeLimitType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:18.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SqlSetting.ini",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\SqlSetting.ini",
+              "RelativeDocumentMoniker": "VariableEditor\\SqlSetting.ini",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\SqlSetting.ini",
+              "RelativeToolTip": "VariableEditor\\SqlSetting.ini",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002768|",
+              "WhenOpened": "2025-12-17T08:19:32.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FunctionWizardWindow.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Views\\FunctionWizardWindow.xaml",
+              "RelativeDocumentMoniker": "VariableEditor\\Views\\FunctionWizardWindow.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Views\\FunctionWizardWindow.xaml",
+              "RelativeToolTip": "VariableEditor\\Views\\FunctionWizardWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-15T02:33:15.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FunctionWizardSecondStepWindow.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Views\\FunctionWizardSecondStepWindow.xaml",
+              "RelativeDocumentMoniker": "VariableEditor\\Views\\FunctionWizardSecondStepWindow.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Views\\FunctionWizardSecondStepWindow.xaml",
+              "RelativeToolTip": "VariableEditor\\Views\\FunctionWizardSecondStepWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-15T02:11:39.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "WriteToVariableService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\WriteToVariableService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\WriteToVariableService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\WriteToVariableService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\WriteToVariableService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:42.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProgressViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\ProgressViewModel.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\ViewModels\\ProgressViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\ProgressViewModel.cs",
+              "RelativeToolTip": "VariableEditor\\ViewModels\\ProgressViewModel.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwCAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:45:30.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "BoolToBorderColorConverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\BoolToBorderColorConverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\BoolToBorderColorConverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\BoolToBorderColorConverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\BoolToBorderColorConverter.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:51:38.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "VariableModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\VariableModel.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Models\\VariableModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\VariableModel.cs",
+              "RelativeToolTip": "VariableEditor\\Models\\VariableModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:19.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "VariableTypeModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\VariableTypeModel.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Models\\VariableTypeModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\VariableTypeModel.cs",
+              "RelativeToolTip": "VariableEditor\\Models\\VariableTypeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:19.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ExtensionToImagePathConverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\ExtensionToImagePathConverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\ExtensionToImagePathConverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\ExtensionToImagePathConverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\ExtensionToImagePathConverter.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:51:42.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ImageVisibilityVonverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\ImageVisibilityVonverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\ImageVisibilityVonverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\ImageVisibilityVonverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\ImageVisibilityVonverter.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:51:46.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FunctionWizardViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\FunctionWizardViewModel.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\ViewModels\\FunctionWizardViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ViewModels\\FunctionWizardViewModel.cs",
+              "RelativeToolTip": "VariableEditor\\ViewModels\\FunctionWizardViewModel.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:42:59.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateNewSpecificationService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\CreateNewSpecificationService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\CreateNewSpecificationService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\CreateNewSpecificationService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\CreateNewSpecificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:37.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateDimensionHighLightService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\CreateDimensionHighLightService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\CreateDimensionHighLightService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\CreateDimensionHighLightService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\CreateDimensionHighLightService.cs",
+              "ViewState": "AgIAAGUBAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:30.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CloseWindowMessage.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\CloseWindowMessage.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\CloseWindowMessage.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\CloseWindowMessage.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\CloseWindowMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:28.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AllOccurrenceLoadService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\AllOccurrenceLoadService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\AllOccurrenceLoadService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\AllOccurrenceLoadService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\AllOccurrenceLoadService.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:18:08.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RangeLimitAnalysisService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\RangeLimitAnalysisService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\RangeLimitAnalysisService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\RangeLimitAnalysisService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\RangeLimitAnalysisService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:18:16.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ReplaceOccurrenceService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\ReplaceOccurrenceService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\ReplaceOccurrenceService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\ReplaceOccurrenceService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\ReplaceOccurrenceService.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:18:18.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SpecificationRuleAnalysisService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\SpecificationRuleAnalysisService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\SpecificationRuleAnalysisService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\SpecificationRuleAnalysisService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\SpecificationRuleAnalysisService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:18:20.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RegisterMessageService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\RegisterMessageService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\RegisterMessageService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\RegisterMessageService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\RegisterMessageService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:40.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PropertyHandlerService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\PropertyHandlerService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\PropertyHandlerService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\PropertyHandlerService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\PropertyHandlerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:26.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoadVariableListService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\LoadVariableListService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\LoadVariableListService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\LoadVariableListService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\LoadVariableListService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:19.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IWriteToVariableService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IWriteToVariableService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\IWriteToVariableService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IWriteToVariableService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\IWriteToVariableService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:18.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ISpecificationRuleAnalysisService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\ISpecificationRuleAnalysisService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\ISpecificationRuleAnalysisService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\ISpecificationRuleAnalysisService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\ISpecificationRuleAnalysisService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:18:15.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IReplaceOccurrenceService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IReplaceOccurrenceService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\IReplaceOccurrenceService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IReplaceOccurrenceService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\IReplaceOccurrenceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:16.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IRangeLimitAnalysisService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IRangeLimitAnalysisService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\IRangeLimitAnalysisService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IRangeLimitAnalysisService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\IRangeLimitAnalysisService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:13.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IPropertyHandlerService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IPropertyHandlerService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\IPropertyHandlerService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IPropertyHandlerService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\IPropertyHandlerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:12.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ILoadVariableListService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\ILoadVariableListService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\ILoadVariableListService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\ILoadVariableListService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\ILoadVariableListService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:10.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IGetFunctions.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IGetFunctions.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\IGetFunctions.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IGetFunctions.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\IGetFunctions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:18:13.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ICreateNewSpecificationService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\ICreateNewSpecificationService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\ICreateNewSpecificationService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\ICreateNewSpecificationService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\ICreateNewSpecificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:06.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ICreateDimensionHighLightService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\ICreateDimensionHighLightService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\ICreateDimensionHighLightService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\ICreateDimensionHighLightService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\ICreateDimensionHighLightService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:54:04.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IAllOccurrencesLoadService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IAllOccurrencesLoadService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\IAllOccurrencesLoadService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\IAllOccurrencesLoadService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\IAllOccurrencesLoadService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:18:12.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FunctionAnalysisService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\FunctionAnalysisService.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Services\\FunctionAnalysisService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Services\\FunctionAnalysisService.cs",
+              "RelativeToolTip": "VariableEditor\\Services\\FunctionAnalysisService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:53:54.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Startup.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Startup.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Startup.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Startup.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:15:23.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "SaveSetting.ini",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\SaveSetting.ini",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\SaveSetting.ini",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\SaveSetting.ini",
+              "RelativeToolTip": "ParametricGenerationServer\\SaveSetting.ini",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002768|",
+              "WhenOpened": "2025-12-17T08:17:16.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DbConfig.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Services\\DbConfig.cs",
+              "RelativeDocumentMoniker": "SqlHelper\\Services\\DbConfig.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Services\\DbConfig.cs",
+              "RelativeToolTip": "SqlHelper\\Services\\DbConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:37:39.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IDatabase.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Services\\IDatabase.cs",
+              "RelativeDocumentMoniker": "SqlHelper\\Services\\IDatabase.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Services\\IDatabase.cs",
+              "RelativeToolTip": "SqlHelper\\Services\\IDatabase.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAUwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:32:36.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ISqlSettingService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Services\\ISqlSettingService.cs",
+              "RelativeDocumentMoniker": "SqlHelper\\Services\\ISqlSettingService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Services\\ISqlSettingService.cs",
+              "RelativeToolTip": "SqlHelper\\Services\\ISqlSettingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:32:50.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MySqlDatabase.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Services\\MySqlDatabase.cs",
+              "RelativeDocumentMoniker": "SqlHelper\\Services\\MySqlDatabase.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Services\\MySqlDatabase.cs",
+              "RelativeToolTip": "SqlHelper\\Services\\MySqlDatabase.cs",
+              "ViewState": "AgIAAHkCAAAAAAAAAAAQwAUBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:32:54.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "SqlSettingService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Services\\SqlSettingService.cs",
+              "RelativeDocumentMoniker": "SqlHelper\\Services\\SqlSettingService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Services\\SqlSettingService.cs",
+              "RelativeToolTip": "SqlHelper\\Services\\SqlSettingService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:32:55.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SqlSettingViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\ViewModels\\SqlSettingViewModel.cs",
+              "RelativeDocumentMoniker": "SqlHelper\\ViewModels\\SqlSettingViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\ViewModels\\SqlSettingViewModel.cs",
+              "RelativeToolTip": "SqlHelper\\ViewModels\\SqlSettingViewModel.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:37:27.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "SqlSettingWindow.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Views\\SqlSettingWindow.xaml",
+              "RelativeDocumentMoniker": "SqlHelper\\Views\\SqlSettingWindow.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Views\\SqlSettingWindow.xaml",
+              "RelativeToolTip": "SqlHelper\\Views\\SqlSettingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T07:29:06.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "VisibilityConverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\VisibilityConverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\VisibilityConverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\VisibilityConverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\VisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T01:27:51.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ConfigSetting\\App.xaml.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\App.xaml.cs",
+              "RelativeToolTip": "ConfigSetting\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:47:56.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "ConfigSetting\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "ConfigSetting\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:42:35.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "ConfigSettingService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\Services\\ConfigSettingService.cs",
+              "RelativeDocumentMoniker": "ConfigSetting\\Services\\ConfigSettingService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\Services\\ConfigSettingService.cs",
+              "RelativeToolTip": "ConfigSetting\\Services\\ConfigSettingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:19:57.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\App.xaml",
+              "RelativeDocumentMoniker": "ConfigSetting\\App.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\App.xaml",
+              "RelativeToolTip": "ConfigSetting\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T06:35:42.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "TypeToVisibilityConverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\TypeToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\TypeToVisibilityConverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\TypeToVisibilityConverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\TypeToVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T01:27:49.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "IConfigSettingService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\Services\\IConfigSettingService.cs",
+              "RelativeDocumentMoniker": "ConfigSetting\\Services\\IConfigSettingService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\Services\\IConfigSettingService.cs",
+              "RelativeToolTip": "ConfigSetting\\Services\\IConfigSettingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:19:58.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "ParametricGeneratorController.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Controllers\\ParametricGeneratorController.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Controllers\\ParametricGeneratorController.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Controllers\\ParametricGeneratorController.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Controllers\\ParametricGeneratorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T01:50:53.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ConfigSetting\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ConfigSetting\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAkwAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:27:32.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\App.xaml.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\App.xaml.cs",
+              "RelativeToolTip": "ParametricGenerator\\App.xaml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAwDkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:00:16.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ConfigSetting\\MainWindow.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ConfigSetting\\MainWindow.xaml",
+              "RelativeToolTip": "ConfigSetting\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T06:03:35.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Parameter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\Parameter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Models\\Parameter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\Parameter.cs",
+              "RelativeToolTip": "VariableEditor\\Models\\Parameter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:17.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IntervalType.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\IntervalType.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Models\\IntervalType.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\IntervalType.cs",
+              "RelativeToolTip": "VariableEditor\\Models\\IntervalType.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:15.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "TypeToReadOnlyConverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\TypeToReadOnlyConverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\TypeToReadOnlyConverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\TypeToReadOnlyConverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\TypeToReadOnlyConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:11.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "TreeviewVisibilityConverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\TreeviewVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\TreeviewVisibilityConverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\TreeviewVisibilityConverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\TreeviewVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:10.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "LevelToMarginConverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\LevelToMarginConverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\LevelToMarginConverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\LevelToMarginConverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\LevelToMarginConverter.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:08.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "LevelToLineMarginConverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\LevelToLineMarginConverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\LevelToLineMarginConverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\LevelToLineMarginConverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\LevelToLineMarginConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:07.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "OccurrenceModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\OccurrenceModel.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Models\\OccurrenceModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Models\\OccurrenceModel.cs",
+              "RelativeToolTip": "VariableEditor\\Models\\OccurrenceModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:43:02.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "LevelToCountConverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\LevelToCountConverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\LevelToCountConverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\LevelToCountConverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\LevelToCountConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:06.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "LevelConverter.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\LevelConverter.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Converters\\LevelConverter.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Converters\\LevelConverter.cs",
+              "RelativeToolTip": "VariableEditor\\Converters\\LevelConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:52:02.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "TreeViewHelper.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ControlHelper\\TreeViewHelper.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\ControlHelper\\TreeViewHelper.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\ControlHelper\\TreeViewHelper.cs",
+              "RelativeToolTip": "VariableEditor\\ControlHelper\\TreeViewHelper.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAYwH0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:50:54.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "LoadingWindow.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\LoadingWindow.xaml",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Views\\LoadingWindow.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\LoadingWindow.xaml",
+              "RelativeToolTip": "ParametricGenerator\\Views\\LoadingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T01:16:31.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "OccurrenceSqlModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Models\\OccurrenceSqlModel.cs",
+              "RelativeDocumentMoniker": "SqlHelper\\Models\\OccurrenceSqlModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\SqlHelper\\Models\\OccurrenceSqlModel.cs",
+              "RelativeToolTip": "SqlHelper\\Models\\OccurrenceSqlModel.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAYwA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:20:18.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ParametricGenerator\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAkwO8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:15:00.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ShowVariableEditResultService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Services\\ShowVariableEditResultService.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Services\\ShowVariableEditResultService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Services\\ShowVariableEditResultService.cs",
+              "RelativeToolTip": "ParametricGenerator\\Services\\ShowVariableEditResultService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:03:08.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "IShowVariableEditResultService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Services\\IShowVariableEditResultService.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Services\\IShowVariableEditResultService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Services\\IShowVariableEditResultService.cs",
+              "RelativeToolTip": "ParametricGenerator\\Services\\IShowVariableEditResultService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:01:47.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "IConfigSettingService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Services\\IConfigSettingService.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Services\\IConfigSettingService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Services\\IConfigSettingService.cs",
+              "RelativeToolTip": "ParametricGenerator\\Services\\IConfigSettingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:01:46.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ConfigSettingService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Services\\ConfigSettingService.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Services\\ConfigSettingService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Services\\ConfigSettingService.cs",
+              "RelativeToolTip": "ParametricGenerator\\Services\\ConfigSettingService.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:03:05.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ParameterViewModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\ViewModels\\ParameterViewModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\ViewModels\\ParameterViewModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\ViewModels\\ParameterViewModel.cs",
+              "RelativeToolTip": "ParametricGenerator\\ViewModels\\ParameterViewModel.cs",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAYwFsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:43:17.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "VariableModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\VariableModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Models\\VariableModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\VariableModel.cs",
+              "RelativeToolTip": "ParametricGenerator\\Models\\VariableModel.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwDUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:00:59.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\App.xaml",
+              "RelativeDocumentMoniker": "ParametricGenerator\\App.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\App.xaml",
+              "RelativeToolTip": "ParametricGenerator\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T07:00:11.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\App.config",
+              "RelativeDocumentMoniker": "ParametricGenerator\\App.config",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\App.config",
+              "RelativeToolTip": "ParametricGenerator\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-14T07:13:07.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Views\\MainWindow.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "ParametricGenerator\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-16T08:43:14.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "ResponseModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\ResponseModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Models\\ResponseModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\ResponseModel.cs",
+              "RelativeToolTip": "ParametricGenerator\\Models\\ResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:00:59.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "RequestModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\RequestModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Models\\RequestModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\RequestModel.cs",
+              "RelativeToolTip": "ParametricGenerator\\Models\\RequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:00:58.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ParameterInfo.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\ParameterInfo.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Models\\ParameterInfo.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\ParameterInfo.cs",
+              "RelativeToolTip": "ParametricGenerator\\Models\\ParameterInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:56:59.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "OccurrenceModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\OccurrenceModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Models\\OccurrenceModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\OccurrenceModel.cs",
+              "RelativeToolTip": "ParametricGenerator\\Models\\OccurrenceModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:42:44.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "DatabaseInfo.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\DatabaseInfo.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Models\\DatabaseInfo.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Models\\DatabaseInfo.cs",
+              "RelativeToolTip": "ParametricGenerator\\Models\\DatabaseInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:03:31.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Program.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Program.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Program.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:15:25.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "SaveChangePartsService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\SaveChangePartsService.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Services\\SaveChangePartsService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\SaveChangePartsService.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Services\\SaveChangePartsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:57:48.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ISaveChangePartsService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\ISaveChangePartsService.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Services\\ISaveChangePartsService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\ISaveChangePartsService.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Services\\ISaveChangePartsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:57:46.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "ICreateAssemblyService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\ICreateAssemblyService.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Services\\ICreateAssemblyService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\ICreateAssemblyService.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Services\\ICreateAssemblyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:57:45.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "IConfigSettingService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\IConfigSettingService.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Services\\IConfigSettingService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\IConfigSettingService.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Services\\IConfigSettingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:57:43.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "CreateAssemblyService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\CreateAssemblyService.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Services\\CreateAssemblyService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\CreateAssemblyService.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Services\\CreateAssemblyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:44:04.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "ConfigSettingService.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\ConfigSettingService.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Services\\ConfigSettingService.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Services\\ConfigSettingService.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Services\\ConfigSettingService.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T02:17:02.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "VariableModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\VariableModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Models\\VariableModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\VariableModel.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Models\\VariableModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:48:22.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "SuppressModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\SuppressModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Models\\SuppressModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\SuppressModel.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Models\\SuppressModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:48:20.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "ResponseModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\ResponseModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Models\\ResponseModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\ResponseModel.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Models\\ResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:48:19.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "RequestModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\RequestModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Models\\RequestModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\RequestModel.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Models\\RequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:48:18.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "OccurrenceModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\OccurrenceModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Models\\OccurrenceModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\OccurrenceModel.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Models\\OccurrenceModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:48:16.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "OccurrenceEditInfoModel.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\OccurrenceEditInfoModel.cs",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\Models\\OccurrenceEditInfoModel.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\Models\\OccurrenceEditInfoModel.cs",
+              "RelativeToolTip": "ParametricGenerationServer\\Models\\OccurrenceEditInfoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:48:14.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "ParameterWindow.xaml",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\ParameterWindow.xaml",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Views\\ParameterWindow.xaml",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\ParameterWindow.xaml",
+              "RelativeToolTip": "ParametricGenerator\\Views\\ParameterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T01:25:58.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "ParametricGenerationServer.csproj",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\ParametricGenerationServer.csproj",
+              "RelativeDocumentMoniker": "ParametricGenerationServer\\ParametricGenerationServer.csproj",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerationServer\\ParametricGenerationServer.csproj",
+              "RelativeToolTip": "ParametricGenerationServer\\ParametricGenerationServer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T01:48:34.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ParametricGenerator\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:18:07.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "LoadingWindow.xaml.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\LoadingWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Views\\LoadingWindow.xaml.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\LoadingWindow.xaml.cs",
+              "RelativeToolTip": "ParametricGenerator\\Views\\LoadingWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:18:01.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "ParameterWindow.xaml.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\ParameterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ParametricGenerator\\Views\\ParameterWindow.xaml.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\ParametricGenerator\\Views\\ParameterWindow.xaml.cs",
+              "RelativeToolTip": "ParametricGenerator\\Views\\ParameterWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:18:11.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "FunctionWizardWindow.xaml.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Views\\FunctionWizardWindow.xaml.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Views\\FunctionWizardWindow.xaml.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Views\\FunctionWizardWindow.xaml.cs",
+              "RelativeToolTip": "VariableEditor\\Views\\FunctionWizardWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:18:37.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "VariableEditor\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\Desktop\\CQUproject\\VariableEditor\\VariableEditor\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "VariableEditor\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:18:26.722Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

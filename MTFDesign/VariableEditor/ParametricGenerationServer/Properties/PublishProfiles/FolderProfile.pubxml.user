@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_PublishTargetUrl>F:\C#\Git\GitRepository\VariableEditor\ParametricGenerationServer\bin\Release\net5.0\publish\</_PublishTargetUrl>
+    <History>True|2025-11-17T08:45:26.0449258Z;True|2025-11-17T15:44:10.7031720+08:00;True|2025-11-17T15:01:22.6502159+08:00;True|2025-11-17T14:28:45.9989414+08:00;True|2025-11-17T13:09:25.7431682+08:00;True|2025-11-07T16:35:22.1462559+08:00;True|2025-11-03T14:20:20.8646666+08:00;False|2025-11-03T14:19:52.5198725+08:00;True|2025-11-03T11:09:16.7716784+08:00;True|2025-10-31T16:44:12.7967519+08:00;True|2025-10-31T16:41:14.9963725+08:00;True|2025-10-31T16:34:49.9092904+08:00;True|2025-10-31T16:24:52.7426518+08:00;True|2025-10-31T16:16:54.1099252+08:00;True|2025-10-31T16:08:14.3926226+08:00;True|2025-10-31T15:07:19.4773142+08:00;True|2025-10-31T15:02:23.0076540+08:00;True|2025-10-31T14:56:29.4858772+08:00;True|2025-10-31T14:22:44.2257596+08:00;False|2025-10-31T14:21:42.7951935+08:00;True|2025-10-31T14:19:46.9002703+08:00;</History>
+  </PropertyGroup>
+</Project>

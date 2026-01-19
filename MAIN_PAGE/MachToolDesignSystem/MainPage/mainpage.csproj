@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CF5051BB-C6BC-4DB2-A2E6-013C5DF04BAF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>MainPage</RootNamespace>
+    <AssemblyName>MainPage</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <LangVersion>8.0</LangVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>8.0</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>8.0</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xaml">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Compile Include="configs\PathConfig.cs" />
+    <Compile Include="Converters\InverseBoolToVisibilityConverter.cs" />
+    <Compile Include="Converters\NullToVisibilityConverter.cs" />
+    <Compile Include="Converters\ReplaceToColorConverter.cs" />
+    <Compile Include="Converters\StepColorConverter.cs" />
+    <Compile Include="Models\InterefaceOptions.cs" />
+    <Compile Include="Models\ProjectData.cs" />
+    <Compile Include="Models\ProjectPageBase.cs" />
+    <Compile Include="Models\RecentProjectItem.cs" />
+    <Compile Include="Models\SuggestionItem.cs" />
+    <Compile Include="Models\Utils.cs" />
+    <Compile Include="Services\AppConfigService.cs" />
+    <Compile Include="Services\AutoReplaceService.cs" />
+    <Compile Include="Services\Logger.cs" />
+    <Compile Include="Services\DeepSeekApiService.cs" />
+    <Compile Include="Models\MainWindowModel.cs" />
+    <Compile Include="Services\ManualReplacementService.cs" />
+    <Compile Include="Services\MTresultConversionService.cs" />
+    <Compile Include="Services\MTresultService.cs" />
+    <Compile Include="Services\ProjectService.cs" />
+    <Compile Include="Services\RecentProjectsService.cs" />
+    <Compile Include="ViewModels\AccuracyAllocationPageViewModel.cs" />
+    <Compile Include="ViewModels\ConfigurationSuggestionDialogViewModel.cs" />
+    <Compile Include="ViewModels\DataBasePageViewModel.cs" />
+    <Compile Include="ViewModels\InferenceViewModel.cs" />
+    <Compile Include="ViewModels\KnowledgeBasePageViewModel.cs" />
+    <Compile Include="ViewModels\MainWindowViewModel.cs" />
+    <Compile Include="ViewModels\NewMTFDPageModelingViewModel.cs" />
+    <Compile Include="ViewModels\NewMTFDPageViewModel.cs" />
+    <Compile Include="ViewModels\NewAccuracyPageViewModel.cs" />
+    <Compile Include="ViewModels\NewAIPageViewModel.cs" />
+    <Compile Include="ViewModels\NewCAEPageViewModel.cs" />
+    <Compile Include="ViewModels\NewMBDPageViewModel.cs" />
+    <Compile Include="ViewModels\NewModelingPageViewModel.cs" />
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ViewModels\ModelBasePageViewModel.cs" />
+    <Compile Include="ViewModels\ModelingPageViewModel.cs" />
+    <Compile Include="ViewModels\MultibodySimulationPageViewModel.cs" />
+    <Compile Include="ViewModels\RelayCommand.cs" />
+    <Compile Include="ViewModels\SimulationPageViewModel.cs" />
+    <Compile Include="ViewModels\ViewModelBase.cs" />
+    <Compile Include="Views\AccuracyAllocationPage.xaml.cs">
+      <DependentUpon>AccuracyAllocationPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ConfigurationSuggestionDialog.xaml.cs">
+      <DependentUpon>ConfigurationSuggestionDialog.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\InferencePage.xaml.cs">
+      <DependentUpon>InferencePage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LoadingWindow.xaml.cs">
+      <DependentUpon>LoadingWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\DataBasePage.xaml.cs">
+      <DependentUpon>DataBasePage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\KnowledgeBasePage.xaml.cs">
+      <DependentUpon>KnowledgeBasePage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ModelBasePage.xaml.cs">
+      <DependentUpon>ModelBasePage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ModelingPage.xaml.cs">
+      <DependentUpon>ModelingPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\MultibodySimulationPage.xaml.cs">
+      <DependentUpon>MultibodySimulationPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\NewMTFDPage.xaml.cs">
+      <DependentUpon>NewMTFDPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\NewAccuracyPage.xaml.cs">
+      <DependentUpon>NewAccuracyPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\NewAIPage.xaml.cs">
+      <DependentUpon>NewAIPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\NewCAEPage.xaml.cs">
+      <DependentUpon>NewCAEPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\NewMBDPage.xaml.cs">
+      <DependentUpon>NewMBDPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\NewModelingPage.xaml.cs">
+      <DependentUpon>NewModelingPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\NewMTFDPageModelingControl.xaml.cs">
+      <DependentUpon>NewMTFDPageModelingControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SimulationPage.xaml.cs">
+      <DependentUpon>SimulationPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SuccessWindow.xaml.cs">
+      <DependentUpon>SuccessWindow.xaml</DependentUpon>
+    </Compile>
+    <Page Include="Views\AccuracyAllocationPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\ConfigurationSuggestionDialog.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\InferencePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\LoadingWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\MainWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\DataBasePage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\KnowledgeBasePage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\ModelBasePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\ModelingPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\MultibodySimulationPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\NewMTFDPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\NewAccuracyPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\NewAIPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\NewCAEPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\NewMBDPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\NewModelingPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\NewMTFDPageModelingControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SimulationPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\SuccessWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="configs\app_config.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="configs\app_config.ini" />
+    <None Include="DI_MIGRATION.md" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="SaveSetting.ini">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <!-- data文件夹：仅保留在项目中，不复制到输出目录（运行时自动生成）-->
+    <None Include="data\aiinf.ini">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </None>
+    <None Include="data\ModifySuggestions.json">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\icons\about.png" />
+    <Resource Include="Res\icons\app.png" />
+    <Resource Include="Res\icons\database.png" />
+    <Resource Include="Res\icons\exit.png" />
+    <Resource Include="Res\icons\export.png" />
+    <Resource Include="Res\icons\help.png" />
+    <Resource Include="Res\icons\import.png" />
+    <Resource Include="Res\icons\knowledge.png" />
+    <Resource Include="Res\icons\simulation.png" />
+    <Resource Include="Res\images\BG.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\icons\newfile.png" />
+    <Resource Include="Res\icons\OpenFile.png" />
+    <Resource Include="Res\icons\virtual.png" />
+    <Resource Include="Res\icons\动力.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\icons\newmodel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\icons\model1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\icons\Assignment.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\icons\gear.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="HelixToolkit.Wpf">
+      <Version>3.1.2</Version>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.8" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 和 x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ParametricGeneratorDll\ParametricGeneratorDll.csproj">
+      <Project>{b8d03e47-d032-4549-91b4-35721839cf76}</Project>
+      <Name>ParametricGeneratorDll</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ReplacementOnly\ReplacementOnly.csproj">
+      <Project>{a6c02d36-c021-4438-80a3-24610728be64}</Project>
+      <Name>ReplacementOnly</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SqlHelper\SqlHelper.csproj">
+      <Project>{2a730ad2-8847-4a4a-bef2-3439836ab361}</Project>
+      <Name>SqlHelper</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\title\new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\icons\machine.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\New\NewMTFD.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\title\redo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\title\save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\title\saveas.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\title\undo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\title\open.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\title\undoall.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Res\icons\model.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="DesignManager">
+      <Guid>{427C71BD-B200-4421-AB49-12DA610B369E}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="SolidEdgeAssembly">
+      <Guid>{3E2B3BD4-F0B9-11D1-BDFD-080036B4D502}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="SolidEdgeConstants">
+      <Guid>{C467A6F5-27ED-11D2-BE30-080036B4D502}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="SolidEdgeFileProperties">
+      <Guid>{AED8FE52-3129-11D1-BC83-0800360E1E02}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="SolidEdgeFramework">
+      <Guid>{8A7EFA3A-F000-11D1-BDFC-080036B4D502}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="SolidEdgeFrameworkSupport">
+      <Guid>{943AC5C6-F4DB-11D1-BE00-080036B4D502}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="SolidEdgeGeometry">
+      <Guid>{3E2B3BE1-F0B9-11D1-BDFD-080036B4D502}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="SolidEdgePart">
+      <Guid>{8A7EFA42-F000-11D1-BDFC-080036B4D502}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
